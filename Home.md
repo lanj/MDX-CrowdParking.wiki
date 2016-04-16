@@ -34,4 +34,4 @@ The app at the moment covers the area around Middlesex Hendon campus.
 
 
 * [ Introduction](https://github.com/lanj/MDX-CrowdParking/wiki/Introduction)
-* [About the Project](https://github.com/lanj/MDX-CrowdParking/wiki/About MDX Parking)
+* [About the Project](https://github.com/lanj/MDX-CrowdParking/wiki/About)
