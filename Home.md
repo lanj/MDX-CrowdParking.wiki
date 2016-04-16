@@ -41,4 +41,4 @@ The app at the moment covers the area around Middlesex Hendon campus.
 * [Documentation](Documentation.md)
 * [API](API.md)
 * [Support](Support.md)
-* [ReadMe](ReadMe.md)
+* [READMe](README.md)
